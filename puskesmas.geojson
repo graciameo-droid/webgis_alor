@@ -1,0 +1,272 @@
+{
+  "type": "FeatureCollection",
+  "name": "puskesmas",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Kenarilang",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.501703,
+          -8.214166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Mebung",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.595052,
+          -8.200463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Mainang",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.62583,
+          -8.284154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Alor Kecil",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.408032,
+          -8.268567000000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Kokar",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.458544,
+          -8.1759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Lawahing",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.539059,
+          -8.166471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Moru",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.514049,
+          -8.256244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Probur",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.417322,
+          -8.374676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Bukapiting",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.759575,
+          -8.170419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Lantoka",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.933734,
+          -8.261018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Maritaing",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.126593,
+          -8.282486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Padang Alang",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.713884,
+          -8.378687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Taman Mataru",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.654963,
+          -8.336006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Lembur",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.718779,
+          -8.174118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Kabir",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.215104,
+          -8.25686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Baranusa",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.086299,
+          -8.364723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Tamalabang",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.25572,
+          -8.356528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Bakalang",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.298778,
+          -8.266659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Puskesmas Kayang",
+        "jenis_fasilitas": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.98052,
+          -8.362356
+        ]
+      }
+    }
+  ]
+}

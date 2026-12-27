@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "desa": "Kuneman",
+    "kecamatan": "Alor Selatan",
+    "tanggal": "12 Mei 2023",
+    "jenis": "Tanah longsor",
+    "penyebab": "Belum tersedia",
+    "latitude": -8.303838,
+    "longitude": 124.569882,
+    "tipeKoordinat": "Koordinat lokasi berdasarkan laporan kejadian",
+    "sumber": "Laporan kejadian tanah longsor"
+  },
+  {
+    "id": 2,
+    "desa": "Welai Selatan",
+    "kecamatan": "Alor Tengah Utara",
+    "tanggal": "April 2021",
+    "jenis": "Tanah longsor",
+    "penyebab": "Belum tersedia",
+    "latitude": null,
+    "longitude": null,
+    "tipeKoordinat": "Perkiraan pusat wilayah desa",
+    "sumber": "Laporan kejadian tanah longsor"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "type": "FeatureCollection",
+  "name": "klinik",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Klinik Pratama Polres Alor",
+        "desa_kelurahan": "Kelurahan Kalabahi Kota",
+        "kecamatan": "Teluk Mutiara",
+        "jenis_fasilitas": "Klinik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5211,
+          -8.2198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Klinik Pratama Kodim 1622/Alor",
+        "desa_kelurahan": "Kelurahan Kalabahi Barat",
+        "kecamatan": "Teluk Mutiara",
+        "jenis_fasilitas": "Klinik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5165,
+          -8.2163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Klinik BP Badu Kalabahi",
+        "desa_kelurahan": "Kelurahan Kalabahi Timur",
+        "kecamatan": "Teluk Mutiara",
+        "jenis_fasilitas": "Klinik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5254,
+          -8.2201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "Klinik St. Elisabeth Kalabahi",
+        "desa_kelurahan": "Kelurahan Kalabahi Kota",
+        "kecamatan": "Teluk Mutiara",
+        "jenis_fasilitas": "Klinik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5202,
+          -8.2175
+        ]
+      }
+    }
+  ]
+}

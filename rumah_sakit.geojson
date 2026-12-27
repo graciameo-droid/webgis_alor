@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "name": "rumah_sakit",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "RSUD Kalabahi",
+        "jenis_fasilitas": "Rumah Sakit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.480247,
+          -8.213126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_fasilitas": "RSB Mola",
+        "jenis_fasilitas": "Rumah Sakit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.276982,
+          -8.213326
+        ]
+      }
+    }
+  ]
+}

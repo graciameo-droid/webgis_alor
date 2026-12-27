@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang - Web GIS Kabupaten Alor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="about-page">
+
+<header id="header">
+    <div class="header-brand">
+        <div class="brand-mark">AL</div>
+        <div>
+            <h1>WEB GIS KABUPATEN ALOR</h1>
+            <p>Sistem Informasi Geografis Kabupaten Alor, Nusa Tenggara Timur</p>
+        </div>
+    </div>
+
+    <nav class="top-nav">
+        <a href="index.html">Beranda & Peta</a>
+        <a class="active" href="about.html">Tentang / About</a>
+        <a class="nav-admin" href="admin.html">Backend Admin</a>
+    </nav>
+</header>
+
+<main class="about-wrap">
+
+    <div class="about-heading">
+        <span class="eyebrow">PROFIL PROYEK</span>
+        <h2>Tentang Web GIS Kabupaten Alor</h2>
+        <p>
+            Web GIS ini menyajikan informasi geografis Kabupaten Alor,
+            termasuk batas wilayah, data pendidikan, fasilitas kesehatan,
+            dan informasi tanah longsor.
+        </p>
+    </div>
+
+    <section class="about-project">
+        <h3>Tujuan Pengembangan</h3>
+        <p>
+            Membantu pengguna melihat persebaran informasi wilayah secara
+            interaktif dan mendukung pengelolaan data geospasial melalui
+            backend administrator.
+        </p>
+    </section>
+
+    <!-- INFORMASI PETA -->
+    <section class="about-project map-info-section">
+
+        <span class="eyebrow">INFORMASI DAN KETERANGAN PETA</span>
+        <h3>Informasi Peta Web GIS Kabupaten Alor</h3>
+
+       
+<div class="map-info-grid">
+
+    <div class="map-info-item">
+        <strong>Disusun oleh</strong>
+        <span>
+            Agnes Erica Ataupah<br>
+            Revi Alini Keluanan<br>
+            Graciana Meo<br>
+            Maria Sri Ayu Aryalins Sasi
+        </span>
+    </div>
+
+    <div class="map-info-item">
+        <strong>Instansi</strong>
+        <span>
+            Prodi Ilmu Komputer,
+            Universitas Katolik Widya Mandira Kupang
+        </span>
+    </div>
+
+    <div class="map-info-item">
+        <strong>Mata Kuliah</strong>
+        <span>Geographic Information System (D231505)</span>
+    </div>
+
+    <div class="map-info-item">
+        <strong>Versi</strong>
+        <span>Desember 2026 (revisi)</span>
+    </div>
+
+</div>
+
+
+        <h3 class="info-subtitle">Deskripsi Aplikasi</h3>
+
+        <p>
+            Web GIS Kabupaten Alor merupakan aplikasi Sistem Informasi
+            Geografis berbasis web untuk menyajikan informasi geografis
+            dan data nonspasial Kabupaten Alor. Aplikasi ini memuat batas
+            wilayah administrasi, informasi pendidikan SD, SMP, dan SMA,
+            fasilitas kesehatan, serta lokasi kejadian tanah longsor.
+            Aplikasi juga menyediakan pencarian wilayah dan alamat,
+            geolocation, informasi atribut peta, rute perjalanan,
+            serta pengelolaan data melalui Backend Admin.
+        </p>
+
+        <h3 class="info-subtitle">Sumber Data</h3>
+
+        <ul class="source-list">
+            <li>
+                <strong>Batas wilayah:</strong>
+                Data batas administrasi Kabupaten Alor yang diolah
+                menggunakan QGIS dan disajikan melalui GeoJSON.
+            </li>
+
+            <li>
+                <strong>Pendidikan:</strong>
+                Data pendidikan SD, SMP, dan SMA per kecamatan.
+            </li>
+
+            <li>
+                <strong>Rumah sakit:</strong>
+                Data fasilitas rumah sakit pada aplikasi.
+            </li>
+
+            <li>
+                <strong>Puskesmas dan klinik:</strong>
+                Data fasilitas kesehatan Kabupaten Alor.
+            </li>
+
+            <li>
+                <strong>Tanah longsor:</strong>
+                Data lokasi kejadian tanah longsor yang ditampilkan
+                sebagai titik pada peta.
+            </li>
+
+            <li>
+                <strong>Peta dasar:</strong>
+                <a href="https://www.openstreetmap.org/copyright"
+                   target="_blank" rel="noopener">
+                   OpenStreetMap contributors
+                </a>.
+            </li>
+
+            <li>
+                <strong>Rute:</strong>
+                Layanan OSRM berbasis jaringan jalan OpenStreetMap
+                apabila layanan tersedia.
+            </li>
+        </ul>
+
+        <h3 class="info-subtitle">Cara Membaca Peta</h3>
+
+        <ul class="source-list">
+            <li>
+                Klik wilayah kecamatan atau desa/kelurahan pada peta
+                untuk melihat informasi atribut.
+            </li>
+
+            <li>
+                Gunakan pencarian wilayah untuk menemukan nama
+                desa atau kelurahan.
+            </li>
+
+            <li>
+                Aktifkan layer pendidikan dan fasilitas kesehatan
+                untuk melihat persebarannya.
+            </li>
+
+            <li>
+                Aktifkan layer tanah longsor untuk melihat titik
+                lokasi kejadian tanah longsor.
+            </li>
+
+            <li>
+                Gunakan tombol Lokasi Saya untuk menampilkan posisi
+                perangkat setelah memberikan izin lokasi.
+            </li>
+
+            <li>
+                Gunakan fitur rute untuk melihat jalur perjalanan
+                apabila layanan rute tersedia.
+            </li>
+        </ul>
+
+        <h3 class="info-subtitle">Pengelolaan Backend</h3>
+
+        <p>
+            Backend Web GIS dikelola oleh administrator. Admin dapat
+            masuk melalui menu Backend Admin untuk mengelola dataset
+            yang didukung aplikasi. Perubahan data perlu diperiksa
+            agar informasi yang ditampilkan pada peta tetap akurat.
+        </p>
+
+    </section>
+
+    <!-- ANGGOTA KELOMPOK -->
+    <div class="team-heading">
+        <div>
+            <span class="eyebrow">TIM PENGEMBANG</span>
+            <h2>Anggota Kelompok</h2>
+        </div>
+        <span class="member-count">4 Anggota</span>
+    </div>
+
+    <section class="team-grid">
+
+        <article class="member-card">
+            <img src="assets/anggota/agnes-erica-ataupah.webp"
+                 alt="Pas foto Agnes Erica Ataupah">
+            <div>
+                <h3>Agnes Erica Ataupah</h3>
+                <p>NIM: 23123236</p>
+            </div>
+        </article>
+
+        <article class="member-card">
+            <img src="assets/anggota/revi-alini-keluanan.webp"
+                 alt="Foto Revi Alini Keluanan">
+            <div>
+                <h3>Revi Alini Keluanan</h3>
+                <p>NIM: 23123131</p>
+            </div>
+        </article>
+
+        <article class="member-card">
+            <img src="assets/anggota/graciana-meo.webp"
+                 alt="Foto Graciana Meo">
+            <div>
+                <h3>Graciana Meo</h3>
+                <p>NIM: 23125125</p>
+            </div>
+        </article>
+
+        <article class="member-card">
+            <img src="assets/anggota/maria-sri-ayu-aryalins-sasi.webp"
+                 alt="Foto Maria Sri Ayu Aryalins Sasi">
+            <div>
+                <h3>Maria Sri Ayu Aryalins Sasi</h3>
+                <p>NIM: 23125013</p>
+            </div>
+        </article>
+
+    </section>
+
+    <p class="about-note">
+        Identitas anggota kelompok ditampilkan sesuai data yang
+        diberikan oleh kelompok.
+    </p>
+
+</main>
+
+<footer class="site-footer">
+    Web GIS Kabupaten Alor · Menu Tentang / About
+</footer>
+
+</body>
+</html>

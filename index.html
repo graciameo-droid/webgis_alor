@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web GIS Kabupaten Alor</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="header-brand">
+            <div class="brand-mark">AL</div>
+            <div><h1>WEB GIS KABUPATEN ALOR</h1>
+            <p>Sistem Informasi Geografis Kabupaten Alor, Nusa Tenggara Timur</p></div>
+        </div>
+        <nav class="top-nav" aria-label="Navigasi utama">
+            <a class="active" href="index.html">Beranda & Peta</a>
+            <a href="about.html">Tentang / About</a>
+            <a class="nav-admin" href="admin.html">Backend Admin</a>
+        </nav>
+    </header>
+
+    <div class="intro-strip"><div><span class="eyebrow">PORTAL GEOSPASIAL DAERAH</span><h2>Jelajahi Kabupaten Alor</h2><p>Informasi wilayah, pendidikan, fasilitas kesehatan, dan titik rawan tanah longsor dalam satu peta.</p></div><div class="intro-tag">PETA INTERAKTIF · DATA WILAYAH</div></div>
+
+    <main class="app-layout">
+
+        <!-- PANEL KIRI -->
+        <aside id="sidebar">
+
+            <button class="btn-reset" onclick="resetPeta()">
+                Reset Filter
+            </button>
+
+            <!-- GEOCODING -->
+            <section class="panel">
+                <h3>🔍 Cari Lokasi (Geocoding)</h3>
+
+                <input type="text" id="addressInput"
+                    placeholder="Ketik nama tempat...">
+
+                <button onclick="cariAlamat()">
+                    Cari Lokasi
+                </button>
+            </section>
+
+            <!-- PENCARIAN WILAYAH -->
+            <section class="panel">
+                <h3>🗺️ Pencarian Wilayah</h3>
+
+                <input type="text" id="searchInput"
+                    placeholder="Cari nama desa/kelurahan...">
+
+                <button onclick="cariWilayah()">
+                    Cari Wilayah
+                </button>
+
+                <button class="btn-secondary" onclick="resetPeta()">
+                    Reset Peta
+                </button>
+            </section>
+
+            <!-- GEOLOCATION -->
+            <section class="panel">
+                <h3>📍 Geolocation</h3>
+
+                <button onclick="lokasiSaya()">
+                    Lokasi Saya
+                </button>
+            </section>
+
+            <!-- INFORMASI TANAH LONGSOR -->
+            <section class="panel longsor-panel">
+                <h3>⛰️ Informasi Tanah Longsor Alor</h3>
+
+                <button onclick="tampilkanLongsorAlor()">
+                    📍 Tampilkan Titik Tanah Longsor
+                </button>
+
+                <div id="hasilLongsor">
+                    Klik tombol untuk menampilkan lokasi desa
+                    dengan tingkat kerawanan tanah longsor tinggi
+                    di Kabupaten Alor.
+                </div>
+            </section>
+
+            <!-- DISTRIBUSI DATA GIS -->
+            <section class="panel">
+                <h3>📊 Distribusi Data GIS</h3>
+
+                <p>
+                    Unduh data geografis Kabupaten Alor
+                    dalam format GeoJSON.
+                </p>
+
+                <button onclick="unduhDataGIS('kecamatan')">
+                    ⬇️ Download Kecamatan (GeoJSON)
+                </button>
+
+                <button onclick="unduhDataGIS('kelurahan')">
+                    ⬇️ Download Desa/Kelurahan (GeoJSON)
+                </button>
+
+                <button onclick="unduhDataGIS('rumah_sakit')">
+                    ⬇️ Download Rumah Sakit
+                </button>
+
+                <button onclick="unduhDataGIS('puskesmas')">
+                    ⬇️ Download Puskesmas
+                </button>
+
+                <button onclick="unduhDataGIS('klinik')">
+                    ⬇️ Download Klinik
+                </button>
+
+                <button onclick="unduhDataGIS('eksternal')">
+                    ⬇️ Download Fasilitas Online
+                </button>
+
+                <p id="statusDistribusi">
+                    Data GIS siap didistribusikan.
+                </p>
+            </section>
+
+            <!-- RUTE PERJALANAN -->
+            <section class="panel">
+                <h3>🚗 Rute Perjalanan</h3>
+
+                <input type="text" id="lokasiAwal"
+                    class="input-rute"
+                    placeholder="Lokasi awal...">
+
+                <input type="text" id="lokasiTujuan"
+                    class="input-rute"
+                    placeholder="Lokasi tujuan...">
+
+                <button onclick="cariRute()">
+                    Tampilkan Rute
+                </button>
+
+                <button class="btn-secondary" onclick="hapusRute()">
+                    Hapus Rute
+                </button>
+
+                <p id="statusRute">
+                    Rute belum dicari.
+                </p>
+
+                <div id="hasilRute"></div>
+            </section>
+
+            <!-- SUMBER DATA -->
+            <p class="sumber-panel">
+                Web GIS Kabupaten Alor
+                <br>
+                Sumber data: GeoJSON, BNPB dan OpenStreetMap.
+            </p>
+
+        </aside>
+
+        <!-- PANEL KANAN: PETA -->
+        <section id="map-container">
+            <div id="map"></div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">Web GIS Kabupaten Alor · Sumber peta © OpenStreetMap · Dikembangkan untuk proyek kelompok GIS.</footer>
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- JavaScript Utama -->
+    <script src="app.js"></script>
+
+</body>
+</html>

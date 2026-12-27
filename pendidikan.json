@@ -1,0 +1,370 @@
+{
+  "kabupaten": "Alor",
+  "data_pendidikan": [
+    {
+      "kecamatan": "Pantar",
+      "SD": {
+        "jumlah_sekolah": 14,
+        "jumlah_guru": 114,
+        "jumlah_siswa": 1039
+      },
+      "SMP": {
+        "jumlah_sekolah": 7,
+        "jumlah_guru": 97,
+        "jumlah_siswa": 496
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 2,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 2,
+        "jumlah_guru": 51,
+        "jumlah_siswa": 387
+      }
+    },
+    {
+      "kecamatan": "Pantar Barat",
+      "SD": {
+        "jumlah_sekolah": 9,
+        "jumlah_guru": 92,
+        "jumlah_siswa": 729
+      },
+      "SMP": {
+        "jumlah_sekolah": 3,
+        "jumlah_guru": 49,
+        "jumlah_siswa": 241
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 1,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 1,
+        "jumlah_guru": 33,
+        "jumlah_siswa": 261
+      }
+    },
+    {
+      "kecamatan": "Pantar Timur",
+      "SD": {
+        "jumlah_sekolah": 20,
+        "jumlah_guru": 165,
+        "jumlah_siswa": 1544
+      },
+      "SMP": {
+        "jumlah_sekolah": 9,
+        "jumlah_guru": 120,
+        "jumlah_siswa": 534
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 2,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 2,
+        "jumlah_guru": 51,
+        "jumlah_siswa": 262
+      }
+    },
+    {
+      "kecamatan": "Pantar Barat Laut",
+      "SD": {
+        "jumlah_sekolah": 7,
+        "jumlah_guru": 61,
+        "jumlah_siswa": 613
+      },
+      "SMP": {
+        "jumlah_sekolah": 5,
+        "jumlah_guru": 56,
+        "jumlah_siswa": 227
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 1,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 1,
+        "jumlah_guru": 13,
+        "jumlah_siswa": 32
+      }
+    },
+    {
+      "kecamatan": "Pantar Tengah",
+      "SD": {
+        "jumlah_sekolah": 18,
+        "jumlah_guru": 160,
+        "jumlah_siswa": 1503
+      },
+      "SMP": {
+        "jumlah_sekolah": 7,
+        "jumlah_guru": 102,
+        "jumlah_siswa": 713
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 1,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 1,
+        "jumlah_guru": 24,
+        "jumlah_siswa": 262
+      }
+    },
+    {
+      "kecamatan": "Alor Barat Daya",
+      "SD": {
+        "jumlah_sekolah": 25,
+        "jumlah_guru": 261,
+        "jumlah_siswa": 2434
+      },
+      "SMP": {
+        "jumlah_sekolah": 13,
+        "jumlah_guru": 207,
+        "jumlah_siswa": 1220
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 4,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 4,
+        "jumlah_guru": 125,
+        "jumlah_siswa": 925
+      }
+    },
+    {
+      "kecamatan": "Mataru",
+      "SD": {
+        "jumlah_sekolah": 11,
+        "jumlah_guru": 89,
+        "jumlah_siswa": 878
+      },
+      "SMP": {
+        "jumlah_sekolah": 5,
+        "jumlah_guru": 68,
+        "jumlah_siswa": 349
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 1,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 1,
+        "jumlah_guru": 22,
+        "jumlah_siswa": 62
+      }
+    },
+    {
+      "kecamatan": "Abad Selatan",
+      "SD": {
+        "jumlah_sekolah": 15,
+        "jumlah_guru": 144,
+        "jumlah_siswa": 1166
+      },
+      "SMP": {
+        "jumlah_sekolah": 5,
+        "jumlah_guru": 91,
+        "jumlah_siswa": 434
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 0,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 0,
+        "jumlah_guru": 0,
+        "jumlah_siswa": 0
+      }
+    },
+    {
+      "kecamatan": "Alor Selatan",
+      "SD": {
+        "jumlah_sekolah": 24,
+        "jumlah_guru": 178,
+        "jumlah_siswa": 1365
+      },
+      "SMP": {
+        "jumlah_sekolah": 10,
+        "jumlah_guru": 135,
+        "jumlah_siswa": 585
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 3,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 3,
+        "jumlah_guru": 59,
+        "jumlah_siswa": 210
+      }
+    },
+    {
+      "kecamatan": "Alor Timur",
+      "SD": {
+        "jumlah_sekolah": 24,
+        "jumlah_guru": 200,
+        "jumlah_siswa": 1235
+      },
+      "SMP": {
+        "jumlah_sekolah": 9,
+        "jumlah_guru": 110,
+        "jumlah_siswa": 535
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 2,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 2,
+        "jumlah_guru": 35,
+        "jumlah_siswa": 266
+      }
+    },
+    {
+      "kecamatan": "Alor Timur Laut",
+      "SD": {
+        "jumlah_sekolah": 15,
+        "jumlah_guru": 133,
+        "jumlah_siswa": 1352
+      },
+      "SMP": {
+        "jumlah_sekolah": 6,
+        "jumlah_guru": 97,
+        "jumlah_siswa": 449
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 2,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 2,
+        "jumlah_guru": 43,
+        "jumlah_siswa": 150
+      }
+    },
+    {
+      "kecamatan": "Pureman",
+      "SD": {
+        "jumlah_sekolah": 9,
+        "jumlah_guru": 60,
+        "jumlah_siswa": 482
+      },
+      "SMP": {
+        "jumlah_sekolah": 3,
+        "jumlah_guru": 32,
+        "jumlah_siswa": 158
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 1,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 1,
+        "jumlah_guru": 17,
+        "jumlah_siswa": 68
+      }
+    },
+    {
+      "kecamatan": "Teluk Mutiara",
+      "SD": {
+        "jumlah_sekolah": 26,
+        "jumlah_guru": 442,
+        "jumlah_siswa": 4840
+      },
+      "SMP": {
+        "jumlah_sekolah": 14,
+        "jumlah_guru": 307,
+        "jumlah_siswa": 2922
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 3,
+        "jumlah_sekolah_swasta": 5,
+        "jumlah_sekolah": 8,
+        "jumlah_guru": 254,
+        "jumlah_siswa": 2900
+      }
+    },
+    {
+      "kecamatan": "Kabola",
+      "SD": {
+        "jumlah_sekolah": 10,
+        "jumlah_guru": 116,
+        "jumlah_siswa": 1030
+      },
+      "SMP": {
+        "jumlah_sekolah": 4,
+        "jumlah_guru": 65,
+        "jumlah_siswa": 377
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 2,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 2,
+        "jumlah_guru": 63,
+        "jumlah_siswa": 203
+      }
+    },
+    {
+      "kecamatan": "Alor Barat Laut",
+      "SD": {
+        "jumlah_sekolah": 21,
+        "jumlah_guru": 243,
+        "jumlah_siswa": 2194
+      },
+      "SMP": {
+        "jumlah_sekolah": 11,
+        "jumlah_guru": 189,
+        "jumlah_siswa": 1013
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 3,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 3,
+        "jumlah_guru": 87,
+        "jumlah_siswa": 346
+      }
+    },
+    {
+      "kecamatan": "Alor Tengah Utara",
+      "SD": {
+        "jumlah_sekolah": 19,
+        "jumlah_guru": 194,
+        "jumlah_siswa": 1729
+      },
+      "SMP": {
+        "jumlah_sekolah": 7,
+        "jumlah_guru": 117,
+        "jumlah_siswa": 615
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 3,
+        "jumlah_sekolah_swasta": 1,
+        "jumlah_sekolah": 4,
+        "jumlah_guru": 67,
+        "jumlah_siswa": 313
+      }
+    },
+    {
+      "kecamatan": "Pulau Pura",
+      "SD": {
+        "jumlah_sekolah": 9,
+        "jumlah_guru": 78,
+        "jumlah_siswa": 668
+      },
+      "SMP": {
+        "jumlah_sekolah": 2,
+        "jumlah_guru": 33,
+        "jumlah_siswa": 236
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 1,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 1,
+        "jumlah_guru": 22,
+        "jumlah_siswa": 131
+      }
+    },
+    {
+      "kecamatan": "Lembur",
+      "SD": {
+        "jumlah_sekolah": 11,
+        "jumlah_guru": 91,
+        "jumlah_siswa": 564
+      },
+      "SMP": {
+        "jumlah_sekolah": 3,
+        "jumlah_guru": 46,
+        "jumlah_siswa": 207
+      },
+      "SMA": {
+        "jumlah_sekolah_negeri": 1,
+        "jumlah_sekolah_swasta": 0,
+        "jumlah_sekolah": 1,
+        "jumlah_guru": 26,
+        "jumlah_siswa": 144
+      }
+    }
+  ],
+  "rekap_smp_kabupaten": {
+    "jumlah_sekolah": 123,
+    "jumlah_guru": 1921,
+    "jumlah_siswa": 11311
+  }
+}
